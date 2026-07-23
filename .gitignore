@@ -1,0 +1,15 @@
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven build folder
+/target/
+
+# Mac junk
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
